@@ -4,7 +4,15 @@
       "trigger": "minecraft:using_item",
       "conditions": {
         "player": {
-          "nbt": "{Tags:[\"role.marine\"]}"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_tags": {
+              "all_of": [
+                "role.marine"
+              ]
+            }
+          }
         }
       }
     }

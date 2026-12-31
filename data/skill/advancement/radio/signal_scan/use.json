@@ -11,7 +11,15 @@
           }
         ],
         "player": {
-          "nbt": "{Tags:[\"role.radio\"]}"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_tags": {
+              "all_of": [
+                "role.radio"
+              ]
+            }
+          }
         }
       }
     }

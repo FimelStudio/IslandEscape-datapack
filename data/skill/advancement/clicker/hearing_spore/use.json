@@ -11,7 +11,15 @@
           }
         ],
         "player": {
-          "nbt": "{Tags:[\"infected.clicker\"]}"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_tags": {
+              "all_of": [
+                "infected.clicker"
+              ]
+            }
+          }
         }
       }
     }

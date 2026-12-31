@@ -4,8 +4,16 @@
       "trigger": "player_interacted_with_entity",
       "conditions": {
         "entity": {
-          "entity_type": "minecraft:interaction",
-          "nbt": "{Tags:[\"entity.generator_interaction\"]}"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "minecraft:interaction",
+            "minecraft:entity_tags": {
+              "all_of": [
+                "entity.generator_interaction"
+              ]
+            }
+          }
         }
       }
     }

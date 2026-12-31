@@ -1,13 +1,12 @@
 {
-    "condition": "minecraft:entity_properties",
-    "entity": "this",
-    "predicate": {
-        "type_specific": {
-            "type": "minecraft:player",
-            "input": {
-                "forward": true,
-                "sneak": true
-            }
-        }
+  "entity": "this",
+  "predicate": {
+    "minecraft:type_specific/player": {
+      "input": {
+        "forward": true,
+        "sneak": true
+      }
     }
+  },
+  "type": "minecraft:entity_properties"
 }

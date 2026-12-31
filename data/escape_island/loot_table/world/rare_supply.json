@@ -1,56 +1,193 @@
 {
   "pools": [
     {
-      "rolls": { "min": 2, "max": 3 },
+      "rolls": {
+        "min": 2,
+        "max": 3,
+        "type": "minecraft:uniform"
+      },
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:string",
           "weight": 50,
-          "functions": [
-            { "function": "minecraft:set_count", "count": { "min": 1, "max": 2 } },
-            { "function": "minecraft:set_components", "components": { "minecraft:custom_data": "{item:\"cable\"}", "minecraft:custom_name": {"text":"线缆","color":"yellow","bold":true,"italic":false}, "minecraft:consumable": {"animation":"spyglass","consume_seconds":999,"has_consume_particles":false,"sound":{"sound_id":""}} }}
+          "modifier": [
+            {
+              "count": {
+                "min": 1,
+                "max": 2,
+                "type": "minecraft:uniform"
+              },
+              "type": "minecraft:set_count"
+            },
+            {
+              "components": {
+                "minecraft:custom_data": "{item:\"cable\"}",
+                "minecraft:custom_name": {
+                  "text": "线缆",
+                  "color": "yellow",
+                  "bold": true,
+                  "italic": false
+                },
+                "minecraft:consumable": {
+                  "animation": "spyglass",
+                  "consume_seconds": 999,
+                  "has_consume_particles": false,
+                  "sound": {
+                    "sound_id": ""
+                  }
+                }
+              },
+              "type": "minecraft:set_components"
+            }
           ]
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:gold_ingot",
           "weight": 30,
-          "functions": [
-            { "function": "minecraft:set_components", "components": { "minecraft:custom_data": "{item:\"fuel_cell\"}", "minecraft:custom_name": {"text":"燃料电池","color":"gold","bold":true,"italic":false}, "minecraft:consumable": {"animation":"spyglass","consume_seconds":999,"has_consume_particles":false,"sound":{"sound_id":""}} }}
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{item:\"fuel_cell\"}",
+                "minecraft:custom_name": {
+                  "text": "燃料电池",
+                  "color": "gold",
+                  "bold": true,
+                  "italic": false
+                },
+                "minecraft:consumable": {
+                  "animation": "spyglass",
+                  "consume_seconds": 999,
+                  "has_consume_particles": false,
+                  "sound": {
+                    "sound_id": ""
+                  }
+                }
+              },
+              "type": "minecraft:set_components"
+            }
           ]
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:golden_apple",
           "weight": 25,
-          "functions": [
-            { "function": "minecraft:set_components", "components": { "minecraft:custom_data": "{item:\"medkit_cold\"}", "minecraft:custom_name": {"text":"急救冷藏箱","color":"aqua","bold":true,"italic":false}, "minecraft:consumable": {"animation":"spyglass","consume_seconds":0,"has_consume_particles":false,"sound":{"sound_id":""}}, "minecraft:lore": [{"text":"右键使用→清除感染期","color":"gray","italic":false}] }}
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{item:\"medkit_cold\"}",
+                "minecraft:custom_name": {
+                  "text": "急救冷藏箱",
+                  "color": "aqua",
+                  "bold": true,
+                  "italic": false
+                },
+                "minecraft:consumable": {
+                  "animation": "spyglass",
+                  "consume_seconds": 0,
+                  "has_consume_particles": false,
+                  "sound": {
+                    "sound_id": ""
+                  }
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "右键使用→清除感染期",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
           ]
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:chainmail_helmet",
           "weight": 20,
-          "functions": [
-            { "function": "minecraft:set_components", "components": { "minecraft:custom_data": "{item:\"gas_mask\"}", "minecraft:custom_name": {"text":"防毒面具","color":"green","bold":true,"italic":false}, "minecraft:lore": [{"text":"戴在头上或放在背包：实验室孢子免疫","color":"gray","italic":false}], "minecraft:item_model": "ie:item/gas_mask" }}
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{item:\"gas_mask\"}",
+                "minecraft:custom_name": {
+                  "text": "防毒面具",
+                  "color": "green",
+                  "bold": true,
+                  "italic": false
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "戴在头上或放在背包：实验室孢子免疫",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "minecraft:item_model": "ie:item/gas_mask"
+              },
+              "type": "minecraft:set_components"
+            }
           ]
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_nugget",
           "weight": 18,
-          "functions": [
-            { "function": "minecraft:set_count", "count": { "min": 6, "max": 8 } },
-            { "function": "minecraft:set_components", "components": { "minecraft:custom_data": "{ammo:1}", "minecraft:item_name": {"text":"9mm 弹药","italic":false,"color":"gray"} }}
+          "modifier": [
+            {
+              "count": {
+                "min": 6,
+                "max": 8,
+                "type": "minecraft:uniform"
+              },
+              "type": "minecraft:set_count"
+            },
+            {
+              "components": {
+                "minecraft:custom_data": "{ammo:1}",
+                "minecraft:item_name": {
+                  "text": "9mm 弹药",
+                  "italic": false,
+                  "color": "gray"
+                }
+              },
+              "type": "minecraft:set_components"
+            }
           ]
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:redstone",
           "weight": 12,
-          "functions": [
-            { "function": "minecraft:set_components", "components": { "minecraft:custom_data": "{item:\"signal_gun\"}", "minecraft:custom_name": {"text":"信号枪","color":"gold","bold":true,"italic":false}, "minecraft:consumable": {"animation":"spyglass","consume_seconds":0,"has_consume_particles":false,"sound":{"sound_id":""}}, "minecraft:lore": [{"text":"右键发射→命中感染体：2伤+标记5s+燃烧","color":"gray","italic":false}] }}
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{item:\"signal_gun\"}",
+                "minecraft:custom_name": {
+                  "text": "信号枪",
+                  "color": "gold",
+                  "bold": true,
+                  "italic": false
+                },
+                "minecraft:consumable": {
+                  "animation": "spyglass",
+                  "consume_seconds": 0,
+                  "has_consume_particles": false,
+                  "sound": {
+                    "sound_id": ""
+                  }
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "右键发射→命中感染体：2伤+标记5s+燃烧",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
           ]
         },
         {
@@ -62,8 +199,34 @@
           "type": "minecraft:item",
           "name": "minecraft:tnt",
           "weight": 5,
-          "functions": [
-            { "function": "minecraft:set_components", "components": { "minecraft:custom_data": "{item:\"oil_drum\"}", "minecraft:custom_name": {"text":"油桶","color":"dark_red","bold":true,"italic":false}, "minecraft:consumable": {"animation":"spyglass","consume_seconds":0,"has_consume_particles":false,"sound":{"sound_id":""}}, "minecraft:lore": [{"text":"右键投掷→范围爆炸+燃烧","color":"gray","italic":false}] }}
+          "modifier": [
+            {
+              "components": {
+                "minecraft:custom_data": "{item:\"oil_drum\"}",
+                "minecraft:custom_name": {
+                  "text": "油桶",
+                  "color": "dark_red",
+                  "bold": true,
+                  "italic": false
+                },
+                "minecraft:consumable": {
+                  "animation": "spyglass",
+                  "consume_seconds": 0,
+                  "has_consume_particles": false,
+                  "sound": {
+                    "sound_id": ""
+                  }
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "右键投掷→范围爆炸+燃烧",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ]
+              },
+              "type": "minecraft:set_components"
+            }
           ]
         },
         {

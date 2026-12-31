@@ -5,7 +5,11 @@
       "conditions": {
         "damage": {
           "source_entity": {
-            "nbt": "{Tags:[\"infected.mother\"]}"
+            "minecraft:entity_tags": {
+              "all_of": [
+                "infected.mother"
+              ]
+            }
           }
         }
       }

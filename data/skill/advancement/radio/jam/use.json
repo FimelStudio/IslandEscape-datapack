@@ -11,7 +11,16 @@
           }
         ],
         "player": {
-          "nbt": "{Tags:[\"retained.radio\",\"infected.common\"]}"
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_tags": {
+              "all_of": [
+                "retained.radio",
+                "infected.common"
+              ]
+            }
+          }
         }
       }
     }

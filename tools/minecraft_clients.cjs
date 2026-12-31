@@ -8,6 +8,10 @@ const manifest = JSON.parse(fs.readFileSync(path.join(sandbox, 'sandbox.json'), 
 if (path.resolve(manifest.root) !== sandbox) throw new Error('Sandbox manifest mismatch');
 const localRequire = createRequire(path.join(sandbox, 'clients', 'package.json'));
 const mineflayer = localRequire('mineflayer');
+const target = '26.3';
+if (!mineflayer.supportedVersions?.includes(target)) {
+  throw new Error('The sandbox Mineflayer must support Minecraft 26.3 before running client acceptance.');
+}
 const { Vec3 } = localRequire('vec3');
 const count = Number(process.argv[3] ?? 4);
 if (!Number.isInteger(count) || count < 1 || count > 20) throw new Error('Client count must be between 1 and 20');
@@ -15,7 +19,7 @@ const names = Array.from({length: count}, (_, i) => 'IE_Test' + String.fromCharC
 const bots = new Map();
 function connect(name) {
   if (bots.has(name)) throw new Error('Client already connected');
-  const bot = mineflayer.createBot({host:'127.0.0.1',port:25576,username:name,auth:'offline',version:'1.21.11',hideErrors:false});
+  const bot = mineflayer.createBot({host:'127.0.0.1',port:25576,username:name,auth:'offline',version:target,hideErrors:false});
   bots.set(name, bot);
   bot.on('spawn', () => { bot.physicsEnabled = false; console.log('SPAWN', name); });
   bot.on('death', () => { console.log('DEATH', name); setTimeout(() => { if (bot.health <= 0) bot.respawn(); }, 50); });

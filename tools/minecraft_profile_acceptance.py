@@ -14,7 +14,7 @@ def main():
     parser.add_argument('--sandbox', required=True)
     args = parser.parse_args()
     test = Acceptance(args.sandbox)
-    profile = {'clients': 12, 'seconds': 15, 'conditions': 'Vanilla 1.21.11, isolated fixture, 3 repairers, headless clients', 'samples': []}
+    profile = {'clients': 12, 'seconds': 15, 'conditions': 'Vanilla 26.3, isolated fixture, 3 repairers, headless clients', 'samples': []}
     try:
         test.cmd('tick freeze')
         if not all(name in test.cmd('list') for name in NAMES):

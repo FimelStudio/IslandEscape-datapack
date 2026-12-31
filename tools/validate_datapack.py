@@ -57,7 +57,7 @@ def validate():
     for path, expected in outputs():
         if not path.exists() or path.read_text(encoding='utf-8') != expected: errors.append('Stale state output: ' + str(path.relative_to(ROOT)))
     pack = json.loads((ROOT/'pack.mcmeta').read_text(encoding='utf-8'))['pack']
-    if pack.get('min_format') != [94, 1] or pack.get('max_format') != [94, 1]: errors.append('Unexpected 1.21.11 pack compatibility')
+    if pack.get('min_format') != [121, 0] or pack.get('max_format') != [121, 0]: errors.append('Expected Java 26.3 data pack format 121.0')
     if errors:
         print('\n'.join(errors)); return 1
     print(f'OK: {len(local)} functions, {count} JSON/metadata files, {len(schedules)} scheduled targets; dependency references and state generation verified.')

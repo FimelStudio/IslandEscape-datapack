@@ -1,14 +1,14 @@
 {
   "pack": {
     "min_format": [
-      94,
-      1
+      121,
+      0
     ],
     "max_format": [
-      94,
-      1
+      121,
+      0
     ],
-    "description": "海岛逃生：黎明前夕 v0.1 · v0.3 开发基础"
+    "description": "海岛逃生 · Island Escape v0.1  |  Java 26.3"
   },
   "filter": {
     "block": [
